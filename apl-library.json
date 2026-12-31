@@ -1,0 +1,20 @@
+{
+  "name": "tesla_wall_connector",
+  "package": "tesla-wall-connector",
+  "version": "1.0.0",
+  "title": "مكتبة tesla_wall_connector للغة APL",
+  "description": "مكتبة tesla_wall_connector للغة APL. كلمات عربية للغة APL تلف حزمة tesla_wall_connector.",
+  "entry": "tesla_wall_connector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tesla-wall-connector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tesla_wall_connector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tesla_wall_connector"
+}
